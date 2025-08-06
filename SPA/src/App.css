@@ -1,0 +1,61 @@
+body { 
+font-family: Arial, sans-serif; 
+margin: 0; 
+padding: 20px; 
+background-color: #f0f2f5; 
+color: #333; 
+display: flex; 
+justify-content: center; 
+align-items: flex-start; /* Alignement en haut pour éviter le centrage 
+vertical sur les grands écrans */ 
+min-height: 100vh; 
+} 
+.App { 
+background-color: #fff; 
+padding: 30px; 
+border-radius: 8px; 
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  text-align: center; 
+  max-width: 600px; 
+  width: 100%; 
+  box-sizing: border-box; /* Inclure le padding dans la largeur totale */ 
+} 
+ 
+h1 { 
+  color: #2c3e50; 
+  margin-bottom: 25px; 
+} 
+ 
+.error-message { 
+  color: #e74c3c; 
+  background-color: #fcebeb; 
+  border: 1px solid #e74c3c; 
+  padding: 10px; 
+  border-radius: 5px; 
+  margin-top: 20px; 
+} 
+ 
+/* Media Queries pour la responsivité */ 
+@media (max-width: 768px) { 
+  .App { 
+    padding: 20px; 
+    margin-top: 20px; /* Un peu d'espace en haut sur les petits écrans 
+*/ 
+  } 
+ 
+  h1 { 
+    font-size: 1.8em; 
+  } 
+} 
+ 
+@media (max-width: 480px) { 
+  body { 
+    padding: 10px; 
+  } 
+  .App { 
+    padding: 15px; 
+  } 
+  h1 { 
+    font-size: 1.5em; 
+  } 
+}
