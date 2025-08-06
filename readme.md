@@ -21,3 +21,5 @@ Le dépôt contient **deux versions distinctes** de l'application :
 ---
 
 ## Visualiser chaque version ici👇👇
+-PWA: **[ma-meteo-pwa](https://ma-meteo-pwa.netlify.app/)**
+-SPA:  **[ma-meteo-spa](https://spa-weather-app.netlify.app/)**
